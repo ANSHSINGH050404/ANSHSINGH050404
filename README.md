@@ -1,155 +1,197 @@
-# ANSH SINGH — GitHub Profile README
+<div align="center">
 
-<!-- boot header -->
-<img alt="Terminal boot sequence for ANSH SINGH — full-stack and agentic AI engineer building tools for AI coding agents" src="https://raw.githubusercontent.com/ANSHSINGH050404/ANSHSINGH050404/main/assets/boot.svg" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:22D3EE&height=160&section=header" width="100%" alt="Cyan wave header" />
 
-<img src="https://raw.githubusercontent.com/ANSHSINGH050404/ANSHSINGH050404/main/assets/divider.svg" width="100%"/>
+# Hey, I'm Ansh Singh 👋
 
-## `$ whoami`
+**Full-stack & agentic AI engineer**
 
-<img alt="Engineering workstation — agentic AI, developer tooling, backend infrastructure, and open-source engineering" src="https://raw.githubusercontent.com/ANSHSINGH050404/ANSHSINGH050404/main/assets/workstation.svg" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1200&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+tools+for+AI+coding+agents;Making+agent+runs+observable;Shipping+reliable+backend+systems;Useful+software+%3E+impressive+demos" alt="Animated introduction: building tools for AI coding agents, observable runs, and reliable backend systems" />
 
-I'm Ansh — a full-stack and agentic AI engineer interested in the infrastructure that makes AI products actually work.
+<br />
 
-I build browser automation, coding-agent tools, workflow engines, streaming APIs, and backend systems. I care about what happens after the demo: retries, observability, state, failure recovery, and whether someone else can reproduce a bug.
+[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=22D3EE)](https://anshdev-tau.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ANSHSINGH050404)
+[![X](https://img.shields.io/badge/Follow_on_X-0D1117?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AnshSin18258375)
+
+**[About](#about) · [Projects](#projects) · [Stack](#stack) · [Open source](#open-source) · [Connect](#connect)**
+
+</div>
+
+<img src="https://raw.githubusercontent.com/ANSHSINGH050404/ANSHSINGH050404/main/assets/boot.svg" width="100%" alt="Terminal boot sequence introducing Ansh Singh and his engineering focus" />
+
+## About
+
+I build the infrastructure that makes AI products work beyond the demo: browser automation, coding-agent tools, workflow engines, streaming APIs, and backend systems.
+
+My favorite problems show up after the first successful run: retries, state, observability, failure recovery, and making a bug reproducible for the next engineer.
 
 ```text
-FOCUS     agentic AI · developer tooling · backend systems
-BUILD     TypeScript · React · Next.js · Node.js
-EXPLORE   coding agents · execution traces · workflow engines
-BELIEVE   useful software > impressive demos
+ansh@dev:~$ cat focus.txt
+
+  FOCUS     agentic AI · developer tooling · backend systems
+  BUILD     TypeScript · React · Next.js · Node.js
+  EXPLORE   coding agents · execution traces · workflow engines
+  BELIEVE   useful software > impressive demos
 ```
 
-### Engineering principles
+<img src="https://raw.githubusercontent.com/ANSHSINGH050404/ANSHSINGH050404/main/assets/workstation.svg" width="100%" alt="Engineering workstation illustrating agentic AI, developer tooling, and backend infrastructure" />
 
-> **Make it observable.** If an agent run cannot be inspected or replayed, debugging becomes guesswork.
+**Make it observable.** Agent runs should be inspectable, explainable, and replayable.
 
-> **Own the boring layer.** Queues, schemas, retries, authorization, and state transitions are where production systems earn their reliability.
+**Own the boring layer.** Queues, schemas, retries, authorization, and state transitions make systems reliable.
 
-> **Automate the second run.** Learn from the first execution. Turn the repeatable parts into software.
+**Automate the second run.** Learn from the first execution. Turn the repeatable parts into software.
 
-## `$ ls -la ./projects`
+## Projects
 
-### 01 / Browseflow
-**Visual AI browser automation**
+### 01 — Browseflow
+**Visual workflows. Real browser automation.**
 
-A visual workflow builder for creating and executing browser automations. Connect URL, action, extraction, observation, agent, HTTP, wait, condition, and email nodes into executable graphs.
+Build executable browser workflows by connecting actions, extraction, observations, agents, HTTP requests, conditions, and more.
 
-- **Workflow execution:** Trigger.dev workers
-- **Browser automation:** Stagehand + Browserbase
-- **Collaborative editing:** Liveblocks
-- **Auth and organizations:** Clerk
-- **Persistence:** Neon + Drizzle
-- **Interface:** React Flow + Next.js
+`Next.js 16` `React 19` `Stagehand` `Browserbase` `Trigger.dev`
 
-`Next.js 16` `React 19` `Stagehand` `Trigger.dev` `Browserbase` `Liveblocks` `Neon` `Drizzle`
-
-[**Live demo ↗**](https://browseflow-wine.vercel.app/) · [**Source code ↗**](https://github.com/ANSHSINGH050404/Browseflow-AI-browser-workflows)
-
----
-
-### 02 / Tracekit
-**Replayable execution traces for coding agents**
-
-A local-first tool for inspecting AI coding-agent sessions. Record tool calls, terminal commands, and file diffs, then replay the session in a local viewer.
-
-Built around a simple idea: agent debugging should start with evidence, not another prompt.
-
-- Inspect execution history
-- Trace commands and tool calls
-- Review file changes
-- Replay recorded sessions locally
-
-[**Source code ↗**](https://github.com/ANSHSINGH050404/Tracekit)
+[Live demo ↗](https://browseflow-wine.vercel.app/) · [Source code ↗](https://github.com/ANSHSINGH050404/Browseflow-AI-browser-workflows)
 
 <details>
-<summary>▶ Watch a recorded session</summary>
+<summary>Explore the engineering</summary>
 
-<img alt="Tracekit demo showing a recorded AI coding-agent session with tool calls, commands, and file diffs" src="https://raw.githubusercontent.com/ANSHSINGH050404/ANSHSINGH050404/main/assets/tracekit-demo.gif" width="100%"/>
-
-Every recorded session is inspectable in a local viewer. No account, database, or network calls are required for the local viewing workflow.
+- **Execution:** Trigger.dev workers
+- **Browser control:** Stagehand + Browserbase
+- **Workflow canvas:** React Flow
+- **Collaborative editing:** Liveblocks
+- **Authentication and organizations:** Clerk
+- **Persistence:** Neon + Drizzle
 
 </details>
 
 ---
 
-### 03 / VoiceVue
-**AI-powered interview practice**
+### 02 — Tracekit
+**Understand what your coding agent actually did.**
 
-A voice-first interview practice application combining real-time speech with AI-generated questions and a web interface for practice sessions, interview libraries, results, and leaderboards.
+A local-first tool for recording and inspecting AI coding-agent sessions: tool calls, terminal commands, and file diffs in a replayable execution history.
+
+Agent debugging should start with evidence, not another prompt.
+
+`Agent tooling` `Execution traces` `Local-first` `Session replay`
+
+[Source code ↗](https://github.com/ANSHSINGH050404/Tracekit)
+
+<details>
+<summary>▶ Watch a recorded agent session</summary>
+
+<br />
+
+<img src="https://raw.githubusercontent.com/ANSHSINGH050404/ANSHSINGH050404/main/assets/tracekit-demo.gif" width="100%" alt="Tracekit replay showing tool calls, terminal commands, and file changes from a recorded coding-agent session" />
+
+Inspect recorded sessions in a local viewer. The local viewing workflow requires no account, database, or network calls.
+
+</details>
+
+---
+
+### 03 — VoiceVue
+**Interview practice that starts with a conversation.**
+
+A voice-first interview practice app with real-time speech, AI-generated questions, interview libraries, results, and leaderboards.
+
+`Next.js` `Gemini` `Vapi` `MongoDB` `JWT`
+
+[Live demo ↗](https://voicevue-ai.vercel.app/) · [Source code ↗](https://github.com/ANSHSINGH050404/voicevue-ai)
+
+<details>
+<summary>Explore the engineering</summary>
 
 - Real-time voice interaction with Vapi
 - Gemini-powered question generation
 - JWT authentication
 - MongoDB-backed application data
-
-`Next.js` `Gemini` `Vapi` `MongoDB` `JWT` `Supabase` `Tailwind` `Radix`
-
-[**Live demo ↗**](https://voicevue-ai.vercel.app/) · [**Source code ↗**](https://github.com/ANSHSINGH050404/voicevue-ai)
-
----
-
-### 04 / CodeGlow
-**Turn code into shareable visuals**
-
-A code-to-image editor for creating polished code screenshots without leaving the browser.
-
-- Live syntax highlighting with Shiki
-- Themes, fonts, backgrounds, and glow effects
-- PNG exports at 1×–4×, SVG, and JPEG
-- Shareable snippets that reopen the original configuration
-- A gallery of remixable starting points
-
-`Next.js 16` `React 19` `Shiki` `Tailwind v4` `Zustand` `Radix` `Bun`
-
-[**Live demo ↗**](https://codeglow-kappa.vercel.app/) · [**Source code ↗**](https://github.com/ANSHSINGH050404/CodeGlow)
-
-## `$ git log --author=@me --merges`
-
-I contribute to open-source projects by fixing real issues, tightening edge cases, and improving production code paths.
-
-**19 merged pull requests** · upstream contributions across developer tools and application infrastructure.
-
-[**Explore my merged PRs ↗**](https://app.notion.com/p/Merge-PR-3ac06bea7008806d98f0e206d90b1482) · [**Browse my GitHub ↗**](https://github.com/ANSHSINGH050404)
-
-## `$ cat stack.txt`
-
-Tools I reach for when building and shipping products.
-
-| Layer | Technologies |
-|---|---|
-| Product | TypeScript, React, Next.js, Tailwind CSS, Radix UI |
-| Backend | Node.js, Hono, Express, REST APIs, WebSockets |
-| Data | PostgreSQL, Neon, MongoDB, Redis, Prisma, Drizzle |
-| AI & agents | OpenAI, Gemini, Anthropic, Vercel AI SDK, LangGraph, Stagehand |
-| Execution | BullMQ, Trigger.dev, Docker, GitHub Actions |
-| Platform | Vercel, Liveblocks, Clerk, Sentry, OpenTelemetry |
-| Other languages | JavaScript, Go, Python, Kotlin |
-
-<details>
-<summary>▸ GitHub repository breakdown</summary>
-
-Based on my repository analysis:
-
-- **207** owned repositories
-- **138** TypeScript repositories
-- **77%** TypeScript by code volume
-- **15.1 MB** of analyzed code
-
-TypeScript is my primary language, but I choose tools based on the system I'm building rather than trying to fit every problem into one stack.
+- Interface built with Tailwind CSS and Radix UI
 
 </details>
 
-## `$ contact --all`
+---
 
-Interested in developer infrastructure, coding agents, agent observability, backend engineering, and open-source collaboration.
+### 04 — CodeGlow
+**Give your code a better frame.**
 
-- **GitHub:** [@ANSHSINGH050404](https://github.com/ANSHSINGH050404)
-- **Portfolio:** [anshdev-tau.vercel.app](https://anshdev-tau.vercel.app)
-- **X:** [@AnshSin18258375](https://x.com/AnshSin18258375)
+A browser-based code-to-image editor for creating shareable screenshots with syntax highlighting, custom themes, backgrounds, and glow effects.
 
-**If you're building tools for developers or making AI agents more reliable, I'd love to hear what you're working on.**
+`Next.js 16` `React 19` `Shiki` `Tailwind v4` `Zustand` `Bun`
 
-<img src="https://raw.githubusercontent.com/ANSHSINGH050404/ANSHSINGH050404/main/assets/divider.svg" width="100%"/>
+[Live demo ↗](https://codeglow-kappa.vercel.app/) · [Source code ↗](https://github.com/ANSHSINGH050404/CodeGlow)
+
+<details>
+<summary>Explore the features</summary>
+
+- Live syntax highlighting with Shiki
+- Custom themes, fonts, backgrounds, and glow effects
+- PNG exports at 1×–4×, plus SVG and JPEG
+- Shareable snippets that restore the original configuration
+- A gallery of remixable starting points
+
+</details>
+
+## Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,express,postgres,mongodb,redis,prisma,docker,git,githubactions,vercel,python,go,kotlin&perline=9" alt="Technology icons: TypeScript, JavaScript, React, Next.js, Tailwind, Node.js, Express, PostgreSQL, MongoDB, Redis, Prisma, Docker, Git, GitHub Actions, Vercel, Python, Go, and Kotlin" />
+
+</div>
+
+<br />
+
+| Area | Tools I work with |
+| :--- | :--- |
+| **Product** | TypeScript · React · Next.js · Tailwind CSS · Radix UI |
+| **Backend** | Node.js · Hono · Express · REST APIs · WebSockets |
+| **Data** | PostgreSQL · Neon · MongoDB · Redis · Prisma · Drizzle |
+| **AI & agents** | OpenAI · Gemini · Anthropic · Vercel AI SDK · LangGraph · Stagehand |
+| **Execution** | BullMQ · Trigger.dev · Docker · GitHub Actions |
+| **Platform** | Vercel · Liveblocks · Clerk · Sentry · OpenTelemetry |
+| **Other languages** | JavaScript · Go · Python · Kotlin |
+
+<details>
+<summary>A snapshot of my repositories</summary>
+
+From my repository analysis:
+
+| Metric | Snapshot |
+| :--- | ---: |
+| Owned repositories | 207 |
+| TypeScript repositories | 138 |
+| TypeScript by code volume | 77% |
+| Analyzed code | 15.1 MB |
+
+TypeScript is my primary language. The system's requirements decide the rest.
+
+</details>
+
+## Open source
+
+I contribute by fixing real issues, tightening edge cases, and improving production code paths across developer tools and application infrastructure.
+
+[![Merged pull requests](https://img.shields.io/badge/Explore_merged_PRs-22D3EE?style=for-the-badge&logo=github&logoColor=0D1117)](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AANSHSINGH050404&type=pullrequests)
+
+[Contribution highlights ↗](https://app.notion.com/p/Merge-PR-3ac06bea7008806d98f0e206d90b1482)
+
+## Connect
+
+I'm interested in developer infrastructure, coding agents, agent observability, backend engineering, and open-source collaboration.
+
+**Building tools for developers or making AI agents more reliable? I'd love to hear about it.**
+
+[Portfolio ↗](https://anshdev-tau.vercel.app) · [GitHub ↗](https://github.com/ANSHSINGH050404) · [X ↗](https://x.com/AnshSin18258375)
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/ANSHSINGH050404/ANSHSINGH050404/main/assets/divider.svg" width="100%" alt="" />
 
 <sub>Built with code, curiosity, and an unreasonable interest in developer tooling.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:22D3EE&height=100&section=footer" width="100%" alt="Cyan wave footer" />
+
+</div>
